@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Engineering Mathematics Portal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f6fb;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #003366, #0059b3);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* NAVBAR */
+nav {
+    background: #00264d;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN SECTION */
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 28px;
+    color: #003366;
+}
+
+/* CARD GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px 50px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #004080;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* LOGIN SECTION */
+.login-section {
+    background: #ffffff;
+    margin: 40px auto;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.login-section h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #004080;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0066cc;
+}
+
+/* FOOTER */
+footer {
+    background: #00264d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Engineering Mathematics Learning Portal</h1>
+    <p>One stop solution to improve conceptual clarity</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Resources</a>
+    <a href="#">Classes</a>
+    <a href="#">Doubt Sessions</a>
+    <a href="#">Login</a>
+</nav>
+
+<h2 class="section-title">Our Learning Features</h2>
+
+<div class="container">
+
+    <div class="card">
+        <h3>📘 Formula Memorization Tricks</h3>
+        <p>Easy tricks, shortcuts, and mnemonics to remember complex engineering mathematics formulas.</p>
+    </div>
+
+    <div class="card">
+        <h3>✏️ Step-by-Step Solved Examples</h3>
+        <p>Topic-wise examples explained clearly to improve problem-solving skills.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎓 Extra Concept Classes</h3>
+        <p>Live and recorded online sessions focused on conceptual understanding.</p>
+    </div>
+
+    <div class="card">
+        <h3>❓ Doubt-Solving Sessions</h3>
+        <p>Scheduled doubt clarification sessions with faculty and mentors.</p>
+    </div>
+
+    <div class="card">
+        <h3>📊 Visual Learning</h3>
+        <p>Graphs, animations, and videos to make learning mathematics simple and interesting.</p>
+    </div>
+
+    <div class="card">
+        <h3>📝 Self-Assessment Quizzes</h3>
+        <p>Interactive quizzes after every topic to test understanding and progress.</p>
+    </div>
+
+</div>
+
+<div class="login-section">
+    <h2>Student Login</h2>
+    <form>
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Branch</label>
+        <input type="text" required>
+
+        <label>Year</label>
+        <select required>
+            <option>Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <label>College Name</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Password</label>
+        <input type="password" required>
+
+        <button>Login</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 Engineering Mathematics Portal | Designed for First Year Students</p>
+</footer>
+
+</body>
+</html>
